@@ -1,101 +1,192 @@
 
-<!-- ================= POURIA | LIQUID GLASS PROFILE ================= -->
+<!-- ===================================================== -->
+<!--                    NOVA.FX | POURIA                    -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-<img src="./hero-glass.svg" width="100%" alt="Nova FX Glass Header"/>
+  <!-- ANIMATED PERSONAL BANNER -->
+  <img src="./banner.gif" width="100%" alt="Pouria | NOVA.FX"/>
+
+  <br/>
+
+  <img src="https://readme-typing-svg.demolab.com?font=SF+Pro+Display&weight=600&size=25&duration=3000&pause=1000&color=8DE8C2&center=true&vCenter=true&width=650&lines=HELLO%2C+I'M+POURIA;CREATIVE+VIDEO+EDITOR;MOTION+DESIGN+ENTHUSIAST;ASPIRING+PYTHON+DEVELOPER" alt="Typing animation"/>
+
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/AGE-18-8DE8C2?style=flat-square&labelColor=15191E"/>
+  <img src="https://img.shields.io/badge/EXPERIENCE-2%2B_YEARS-8DE8C2?style=flat-square&labelColor=15191E"/>
+  <img src="https://img.shields.io/badge/STATUS-LEARNING_PYTHON-8DE8C2?style=flat-square&labelColor=15191E"/>
+
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/BASED_IN-Iran-15191E?style=flat-square&logo=googlemaps&logoColor=8DE8C2"/>
+  <img src="https://img.shields.io/badge/FOCUS-CREATIVITY_%26_TECHNOLOGY-15191E?style=flat-square"/>
+
+</div>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=25&duration=2800&pause=900&color=9FE7CC&center=true&vCenter=true&width=700&lines=HEY%2C+I'M+POURIA;CREATIVE+MIND.+TECH+ENTHUSIAST.;VIDEO+EDITOR+%7C+PYTHON+LEARNER;CREATE.+LEARN.+BUILD.+REPEAT." alt="Typing animation"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/AGE-18-9FE7CC?style=for-the-badge&labelColor=111820"/>
-<img src="https://img.shields.io/badge/EXPERIENCE-2%2B_YEARS-9FE7CC?style=for-the-badge&labelColor=111820"/>
-<img src="https://img.shields.io/badge/STATUS-PYTHON_LEARNER-9FE7CC?style=for-the-badge&labelColor=111820"/>
-
-<br/><br/>
-
-**DESIGN MINDED · TECH DRIVEN · ALWAYS EVOLVING**
-
-</div>
-
-<img src="./divider.svg" width="100%" alt="Glass divider"/>
-
-## ◈ ABOUT ME
-
-Hi, I'm **Pouria**, an 18-year-old creative video editor with over **2 years of experience** in video editing and visual storytelling.
-
-I'm passionate about creativity, visual design, and technology. I specialize in **Adobe After Effects** and **Adobe Premiere Pro**, while currently exploring Python and software development.
-
-I enjoy turning ideas into polished visual experiences and constantly challenging myself to learn something new.
-
-> *Think creatively. Build intelligently. Never stop evolving.*
-
-<img src="./divider.svg" width="100%" alt="Glass divider"/>
-
-## ◈ CREATIVE & TECHNICAL SKILLS
+---
 
 <div align="center">
 
-### 🎬 VIDEO EDITING & POST-PRODUCTION
+## ABOUT ME
 
-<img src="https://skillicons.dev/icons?i=ae,pr&theme=dark" alt="Adobe After Effects and Premiere Pro"/>
+*Creating visuals. Exploring technology. Building ideas.*
+
+</div>
+
+<table>
+<tr>
+<td width="100%">
+
+### 👋 Hello, I'm Pouria.
+
+I'm an **18-year-old creative video editor** with over **2 years of experience** in video editing and visual storytelling.
+
+I'm passionate about creativity, motion design, and technology. I work with Adobe After Effects and Premiere Pro to turn ideas into engaging visual experiences.
+
+Currently expanding my technical skills through **Python programming** and exploring the world of software development.
+
+> "Creativity meets technology. Every idea starts somewhere."
+
+</td>
+</tr>
+</table>
 
 <br/>
 
-### 💻 DEVELOPMENT & TECHNOLOGY
-
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Python, Git, GitHub and VS Code"/>
-
-</div>
-
-<img src="./divider.svg" width="100%" alt="Glass divider"/>
-
-## ◈ CURRENTLY EXPLORING
-
-| AREA | FOCUS |
-|:---|:---|
-| 🐍 Python | Programming fundamentals |
-| 💻 Development | Software development |
-| 🎬 Creative | Motion graphics & visual effects |
-| ⚡ Technology | Creative workflows & new tools |
-
-<img src="./divider.svg" width="100%" alt="Glass divider"/>
-
-## ◈ GITHUB ANALYTICS
+---
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Puria10&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9FE7CC&icon_color=9FE7CC&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics"/>
+## CREATIVE & TECHNICAL TOOLKIT
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Puria10&layout=compact&hide_border=true&bg_color=0D1117&title_color=9FE7CC&text_color=E6EDF3" alt="Most used languages"/>
+*Tools I use to create, edit, and build.*
+
+<br/>
+
+### 🎬 VIDEO EDITING & MOTION DESIGN
+
+<img src="https://skillicons.dev/icons?i=ae,pr&theme=dark" alt="Adobe tools"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Adobe_After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white"/>
+<img src="https://img.shields.io/badge/Adobe_Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Puria10&hide_border=true&background=0D1117&ring=9FE7CC&fire=9FE7CC&currStreakLabel=9FE7CC&sideLabels=E6EDF3&dates=8B949E" alt="GitHub streak"/>
+### 💻 DEVELOPMENT & WORKFLOW
+
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Development tools"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Python-Learning-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-Editor-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
 
 </div>
 
-<img src="./divider.svg" width="100%" alt="Glass divider"/>
+<br/>
 
-## ◈ CONNECT
+---
 
 <div align="center">
+
+## CURRENTLY EXPLORING
+
+*Learning, experimenting, and improving.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 🐍 PYTHON
+
+Programming fundamentals, problem solving, and building projects.
+
+</td>
+<td width="50%" align="center">
+
+### 🎨 CREATIVE DESIGN
+
+Motion graphics, visual storytelling, and post-production.
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### 💻 DEVELOPMENT
+
+Software development and programming concepts.
+
+</td>
+<td width="50%" align="center">
+
+### ⚡ TECHNOLOGY
+
+Creative workflows, tools, and new technologies.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+---
+
+<div align="center">
+
+## GITHUB ANALYTICS
+
+*Consistency creates progress.*
+
+<br/>
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Puria10&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8DE8C2&icon_color=8DE8C2&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=Puria10&hide_border=true&background=0D1117&ring=8DE8C2&fire=8DE8C2&currStreakLabel=8DE8C2&sideLabels=E6EDF3&dates=8B949E" alt="GitHub streak"/>
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Puria10&layout=compact&hide_border=true&bg_color=0D1117&title_color=8DE8C2&text_color=E6EDF3" alt="Most used languages"/>
+
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+
+## CONNECT
+
+*Ideas are better when shared.*
+
+<br/>
 
 <a href="https://github.com/Puria10">
-<img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=9FE7CC"/>
+  <img src="https://img.shields.io/badge/GitHub-Puria10-15191E?style=for-the-badge&logo=github&logoColor=8DE8C2"/>
 </a>
 
 <br/><br/>
 
-<img src="./footer-glass.svg" width="100%" alt="Glass footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:101820,50:173C35,100:8DE8C2" width="100%" alt="Footer"/>
 
-### CREATE. LEARN. BUILD. REPEAT.
+### CREATE. EXPLORE. EVOLVE.
 
-**Always creating. Always learning. Always evolving.**
+<sub>Designed with creativity by Pouria | NOVA.FX</sub>
 
 </div>
 
-<!-- ================= END OF PROFILE ================= -->
+<!-- ===================================================== -->
+<!--                     END OF README                     -->
+<!-- ===================================================== -->
